@@ -24,9 +24,9 @@ public class EditorView {
 
     public EditorView() {
         ToolBar toolbar = new ToolBar(
-                lineBtn, rectBtn, ellipseBtn, triangleBtn, polygonBtn, clearBtn, deleteBtn,
+                lineBtn, rectBtn, ellipseBtn, triangleBtn, clearBtn,
                 colorPicker,
-                saveBtn, loadBtn, svgBtn
+                saveBtn, loadBtn
         );
 
         root.setTop(toolbar);

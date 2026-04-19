@@ -11,7 +11,7 @@ import java.util.Scanner;
 
 public class FileManager {
 
-    // ===================== SAVE =====================
+    // save
     public static void save(EditorModel model, Stage stage) {
         FileChooser fileChooser = new FileChooser();
         fileChooser.setTitle("Save Drawing");
@@ -45,7 +45,7 @@ public class FileManager {
         }
     }
 
-    // ===================== LOAD =====================
+    // load
     public static void load(EditorModel model, Pane canvas, Stage stage) {
 
         FileChooser fileChooser = new FileChooser();
@@ -61,7 +61,7 @@ public class FileManager {
 
         try (Scanner scanner = new Scanner(file)) {
 
-            // очистка
+            // clear
             model.getShapes().clear();
             canvas.getChildren().clear();
 
@@ -110,7 +110,7 @@ public class FileManager {
         }
     }
 
-    // ===================== JSON PARSER (простой) =====================
+    // json
     private static double extract(String json, String key) {
         try {
             String[] parts = json.split("\"" + key + "\":");

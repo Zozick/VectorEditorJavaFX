@@ -13,7 +13,7 @@ public class TriangleShape extends DrawableShape {
 
         triangle = new Polygon();
 
-        // начальные точки (одна точка)
+        // начальные точки
         triangle.getPoints().addAll(
                 x, y,
                 x, y,
@@ -26,7 +26,6 @@ public class TriangleShape extends DrawableShape {
         return triangle;
     }
 
-    // 🔥 вызывается при каждом движении мыши
     public void update(double currentX, double currentY) {
 
         double x1 = startX;

@@ -130,7 +130,7 @@ public class EditorController {
     }
 
 
-    // ===================== MOUSE EVENTS =====================
+    // Собития мыши
 
     private void onMousePressed(MouseEvent e) {
 
@@ -194,13 +194,11 @@ public class EditorController {
 
         DrawableShape selected = model.getSelected();
 
-        // 🔥 RESIZE
         if (mode.equals("RESIZE") && selected != null) {
             showHandles(selected);
             return;
         }
 
-        // 🔥 MOVE (ТОЛЬКО ЕСЛИ mode MOVE)
         if (mode.equals("MOVE") && selected != null) {
 
             selected.move(x - startX, y - startY);
@@ -212,7 +210,6 @@ public class EditorController {
             return;
         }
 
-        // 🔥 DRAW (ТОЛЬКО если DRAW)
         if (mode.equals("DRAW") && currentShape != null) {
 
             if (currentShape instanceof LineShape line) {
@@ -258,9 +255,8 @@ public class EditorController {
         // сбросить выбор
         model.selectShape(-1, -1);
     }
-
+    // завершили рисование
     private void onMouseReleased() {
-        // завершили рисование
         mode = "IDLE";
         activeHandle =  null;
         currentShape = null;

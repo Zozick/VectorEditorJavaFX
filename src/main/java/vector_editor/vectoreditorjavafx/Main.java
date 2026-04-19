@@ -17,7 +17,7 @@ public class Main extends Application {
 
         Scene scene = new Scene(view.getRoot(), 1000, 700);
         stage.setScene(scene);
-        stage.setTitle("Vector Editor MVC");
+        stage.setTitle("Vector Editor");
         stage.show();
     }
 
